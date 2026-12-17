@@ -1,0 +1,264 @@
+.reis {
+  --ink: #191b1d;
+  --hot: #ff622b;
+  --line: #d7d8d6;
+  font: 400 16px/1.45 "Onest Variable", Arial, sans-serif;
+  background: #f3f4f0;
+  color: var(--ink);
+}
+.reis :where(p, h1, h2, h3, fieldset, legend) { margin: 0; padding: 0; border: 0; min-width: 0 }
+.reis :where(button, select, input) { font: inherit; color: inherit; background: none; border: none; padding: 0; margin: 0 }
+.reis :where(button, a, select, summary, input[type=checkbox]) { cursor: pointer }
+.reis a { color: inherit; text-decoration: none }
+.reis :focus-visible { outline: 3px solid #1485ec; outline-offset: 3px }
+.reis svg { flex-shrink: 0 }
+.reis .r-shell { width: min(89%, 1370px); margin-inline: auto }
+.reis header, .reis footer { background: var(--ink); color: white }
+.reis :is(header, footer) .r-shell, .reis nav { display: flex; align-items: center; justify-content: space-between; gap: 2.4vw }
+.reis header .r-shell { min-height: 78px }
+.reis :is(header, footer) a { display: inline-flex; gap: 8px; align-items: center; font-weight: 500; transition: color .18s }
+.reis :is(header, footer) a:hover { color: var(--hot) }
+.reis :is(header, footer) .r-logo { font: italic 950 36px/.95 "Manrope Variable", Arial, sans-serif; letter-spacing: -.075em; gap: 4px }
+.reis .r-logo svg { color: var(--hot); font-size: 40px }
+.reis .r-back { font-size: 14px; padding: 10px 16px; border: 1px solid #646567; border-radius: 6px }
+.reis .r-hero { position: relative; isolation: isolate; background: #101113; color: white }
+.reis .r-hero img { position: absolute; z-index: -1; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 65% 49% }
+.reis .r-hero::before { content: ""; position: absolute; inset: 0; z-index: 0; background: #110d0b38 }
+.reis .r-hero .r-shell { position: relative; padding-block: clamp(56px, 5.4vw, 105px) clamp(62px, 6vw, 114px) }
+.reis .r-mini { display: flex; align-items: center; gap: 10px; text-transform: uppercase; font: 600 13px/1.25 "Manrope Variable", sans-serif; letter-spacing: .11em }
+.reis .r-hero .r-mini { border-left: 4px solid var(--hot); padding-left: 10px }
+.reis h1 { font-size: clamp(64px, 7.8vw, 152px); font-weight: 780; line-height: .96; letter-spacing: -.065em; margin: .28em 0 .24em -.045em }
+.reis h1 span { color: var(--hot) }
+.reis .r-hero p { font-size: clamp(16px, 1.45vw, 25px); letter-spacing: -.025em; margin-bottom: 1.9em }
+.reis .r-button {
+  display: inline-flex; align-items: center; justify-content: space-between; gap: 30px;
+  background: var(--hot); border-radius: 6px; min-height: 60px; padding: 14px 24px;
+  font-size: clamp(16px, 1.25vw, 21px); color: #141414; font-weight: 640; letter-spacing: -.025em;
+  transition: background .2s, transform .2s;
+}
+.reis .r-button:hover { background: #ff804d }
+.reis .r-button:active { transform: translateY(2px) }
+.reis .r-button:disabled { background: #aaa; cursor: default }
+.reis h2 { font-size: clamp(38px, 4vw, 72px); font-weight: 650; letter-spacing: -.06em; line-height: 1.07 }
+.reis .r-estimate { padding-block: clamp(44px, 5.1vw, 95px) }
+.reis .r-calc { margin-top: 32px; display: grid; grid-template-columns: minmax(0, 1.46fr) minmax(340px, 1fr); gap: 16px }
+.reis :is(.r-inputs, .r-receipt) { padding: clamp(22px, 2.35vw, 40px); border-radius: 12px }
+.reis .r-inputs { background: white; display: grid; align-content: start; gap: 22px }
+.reis :is(.r-route, .r-pair) { display: grid; gap: 14px; grid-template-columns: repeat(2, minmax(0, 1fr)) }
+.reis .r-route { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 10px }
+.reis .r-field { position: relative; display: flex; flex-direction: column; align-items: stretch; font-size: 14px; gap: 7px; color: #595c5e; min-width: 0 }
+.reis .r-field :is(input, select) { appearance: none; background: #f3f4f0; border: 1px solid #edece9; border-radius: 6px; width: 100%; height: 54px; padding-inline: 14px; font-size: 17px; color: var(--ink); font-weight: 500 }
+.reis .r-field select { padding-right: 36px; text-overflow: ellipsis }
+.reis .r-field svg { position: absolute; right: 12px; bottom: 20px; pointer-events: none; color: var(--ink) }
+.reis .r-field [aria-invalid=true] { border-color: #b62d0c }
+.reis .r-error { color: #b62d0c; font-size: 14px }
+.reis .r-swap { margin-top: 27px; display: grid; place-items: center; border: 1px solid var(--line); width: 44px; height: 44px; border-radius: 50% }
+.reis .r-swap:hover { background: var(--ink); color: white }
+.reis legend { font-weight: 600; font-size: 17px; padding-bottom: 10px }
+.reis .r-extra { display: flex; align-items: center; gap: 10px; min-height: 42px; cursor: pointer }
+.reis .r-extra input { accent-color: #ec531d; width: 20px; height: 20px; flex: none }
+.reis .r-extra span { margin-left: auto; color: #5a5d60; font-weight: 500; white-space: nowrap }
+.reis .r-receipt { background: var(--ink); color: white; display: flex; flex-direction: column; gap: 15px }
+.reis .r-receipt .r-mini { color: #ff885a }
+.reis h3 { margin: 16px 0 23px; font-size: clamp(23px, 2.15vw, 36px); letter-spacing: -.045em; font-weight: 580; line-height: 1.15 }
+.reis :is(h3, strong) svg { vertical-align: middle; margin: 0 .1em; font-size: .85em }
+.reis .r-cost, .reis .r-total { display: flex; align-items: center; gap: 14px; justify-content: space-between; margin-block: 14px 5px }
+.reis .r-cost b { font-weight: 500; white-space: nowrap }
+.reis .r-total { border-top: 1px dashed #83868a; margin-top: 26px; padding-top: 20px }
+.reis .r-total strong { font-size: clamp(30px, 3vw, 45px); letter-spacing: -.06em; font-weight: 600 }
+.reis .r-receipt small { color: #bec1c5; display: block }
+.reis dialog { border: 0; padding: 0; border-radius: 12px; background: white; color: var(--ink); width: min(94%, 620px); max-width: 94%; max-height: 90dvh; margin: auto }
+.reis dialog::backdrop { background: #111317b8 }
+.reis dialog form { padding: clamp(23px, 3vw, 40px) }
+.reis dialog h3 { margin-top: 0 }
+.reis dialog .r-close { position: absolute; right: 6px; top: 6px; display: grid; place-items: center; width: 44px; height: 44px }
+.reis dialog p { color: #555; margin-block: 10px 18px }
+.reis dialog .r-button { width: 100%; gap: 8px }
+.reis .r-info { display: grid; grid-template-columns: 30% minmax(0,1fr); gap: 20px; border-top: 1px solid var(--line); padding-block: clamp(40px, 4vw, 75px) }
+.reis summary { list-style: none }
+.reis summary::-webkit-details-marker { display: none }
+.reis details[open] svg { transform: rotate(45deg) }
+.reis details p { margin-bottom: 24px; color: #45484a; max-width: 65ch }
+@media (max-width: 1020px) {
+  .reis .r-shell { width: 92% }
+  .reis .r-calc { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) }
+  .reis .r-info { grid-template-columns: 1fr }
+  .reis .r-hero p { max-width: 40vw }
+}
+@media (max-width: 860px) {
+  .reis .r-calc { grid-template-columns: minmax(0, 1fr) }
+  .reis nav { display: none }
+  .reis .r-hero img { object-position: 57% center }
+  .reis header .r-shell { min-height: 68px }
+}
+@media (max-width: 680px) {
+  .reis .r-shell { width: 90% }
+  .reis :is(header, footer) .r-logo { font-size: 28px }
+  .reis .r-logo svg { font-size: 31px }
+  .reis .r-back { border: none; padding: 12px 0; font-size: 13px; gap: 5px }
+  .reis .r-mini { font-size: 11px }
+  .reis h1 { font-size: clamp(52px, 15vw, 76px) }
+  .reis .r-hero p { max-width: none; font-size: 15px; margin-bottom: 22px }
+  .reis .r-button { width: 100%; min-height: 54px; padding-inline: 16px; gap: 10px }
+  .reis .r-calc { margin-top: 20px }
+  .reis :is(.r-inputs, .r-receipt) { padding: 20px 16px }
+  .reis .r-route { position: relative; grid-template-columns: 1fr }
+  .reis .r-swap { position: absolute; z-index: 1; background: #fff; right: 35px; top: 50%; transform: translateY(-50%) rotate(90deg); margin: 0 }
+  .reis .r-pair { gap: 9px }
+  .reis .r-extra { font-size: 14px; gap: 7px; min-height: 48px }
+}
+
+
+.reis header { position: relative; z-index: 3 }
+.reis .r-menu { display: none }
+.reis .r-back { order: 2 }
+.reis .r-hero-link { display: inline-flex; gap: 12px; align-items: center; margin-left: 2.2vw; min-height: 48px; font-size: clamp(16px,1.25vw,21px); letter-spacing: -.02em }
+.reis .r-hero-link:hover { color: #ff916a }
+.reis .r-heading, .reis .r-foot-main, .reis .r-foot-note { display: flex; justify-content: space-between; align-items: center; gap: 24px }
+.reis .r-link { display: inline-flex; gap: 8px; align-items: center; font-weight: 550; font-size: 15px; color: #555; text-decoration: underline; text-underline-offset: 4px; min-height: 42px }
+.reis .r-link:hover { color: #ac350b }
+.reis .r-inputs { min-width: 0; grid-template-columns: minmax(0,1fr) }
+.reis .r-dimensions { margin-top: -16px }
+.reis .r-dimensions p, .reis fieldset p { color: #606466; font-size: 14px; margin-bottom: 12px }
+.reis .r-dimensions .r-error { color: #b62d0c }
+.reis .r-sizes { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 10px; margin: 8px 0 }
+.reis .r-options { display: grid; gap: 6px }
+.reis .r-choice {
+  display: grid; grid-template-columns: auto auto 1fr auto minmax(92px,auto); align-items: center;
+  gap: 12px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 6px; cursor: pointer;
+}
+.reis .r-choice:hover { background: #f3f4f0 }
+.reis .r-choice input { accent-color: #df4913; width: 18px; height: 18px; cursor: pointer }
+.reis .r-choice svg { width: 23px; height: 23px }
+.reis .r-choice:has(:checked) { border-color: #ea531c; background: #fff3ec }
+.reis .r-choice small { color: #595c5e }
+.reis .r-choice b { font-weight: 600; text-align: right }
+.reis .r-current { width: 100%; aspect-ratio: 2.45; object-fit: cover; object-position: 50% 56%; border-radius: 6px; margin-bottom: 22px }
+.reis .r-receipt { position: sticky; top: 16px; align-self: start }
+.reis .r-receipt .r-button { width: 100% }
+.reis .r-savings { display: inline-flex; align-items: center; gap: 10px; color: #ff916a; font-size: 15px; padding-bottom: 8px; text-align: left }
+.reis .r-savings:hover { text-decoration: underline }
+.reis .r-order-fields { display: grid; gap: 14px; margin-bottom: 22px; grid-template-columns: minmax(0,1fr) }
+.reis dialog .r-mini { color: #b83c10; margin-bottom: 14px }
+.reis dialog .r-field select { appearance: auto; padding-right: 8px }
+.reis dialog .r-field input[type=date] { appearance: auto; min-width: 0 }
+.reis dialog .r-button { font-size: 16px }
+.reis dialog .r-pair .r-button { justify-content: center; min-height: 52px }
+.reis dialog .r-pair .r-button + .r-button { background: var(--ink); color: white }
+.reis dialog h3:focus { outline: none }
+.reis dialog .r-close { background: white; border-radius: 50% }
+.reis dialog .r-close:hover { background: #f3f4f0 }
+.reis dialog { overscroll-behavior: contain }
+body:has(.reis dialog[open]) { overflow: hidden }
+.reis dl { margin: 0 }
+.reis dl div { display: flex; justify-content: space-between; gap: 10px; padding-block: 10px; border-bottom: 1px solid #dddddd }
+.reis dl dd { text-align: right; overflow-wrap: anywhere; margin: 0 }
+.reis dialog dt { color: #666; min-width: 30% }
+.reis dialog dl div:last-child { align-items: baseline; font-weight: 600; font-size: 22px }
+.reis .r-dialog-controls { display: flex; justify-content: space-between; gap: 8px; font-size: 15px; margin-top: 12px }
+.reis .r-dialog-controls button { display: flex; gap: 6px; align-items: center; min-height: 44px }
+.reis .r-dialog-controls button:hover { text-decoration: underline }
+.reis .r-fleet { background: #1b1d1f; color: white; padding-block: clamp(54px, 6vw, 104px) }
+.reis .r-fleet .r-heading { margin-bottom: clamp(28px, 3vw, 60px); align-items: end }
+.reis .r-heading p { max-width: 400px; color: #d3d4d7 }
+.reis .r-trucks { display: grid; gap: 2vw; grid-template-columns: repeat(3, minmax(0,1fr)) }
+.reis .r-trucks article { display: flex; flex-direction: column }
+.reis .r-trucks img { width: 100%; height: auto; border-radius: 6px }
+.reis .r-trucks h3 { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 22px 0 10px; font-size: clamp(24px, 2.35vw, 38px) }
+.reis .r-trucks h3 small { font-size: .76em; color: #ff834e; white-space: nowrap }
+.reis .r-trucks p { color: #c1c4c6; margin-bottom: 22px }
+.reis .r-trucks dl { margin-top: auto; font-size: clamp(14px,1.15vw,17px) }
+.reis .r-trucks dt { color: #a7aaae }
+.reis .r-trucks dl div { border-color: #414448 }
+.reis .r-trucks a { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-weight: 500; margin-top: 24px; padding: 16px; border: 1px solid #939699; border-radius: 6px; transition: background .2s, color .2s }
+.reis .r-trucks a:hover { background: var(--hot); color: #141414; border-color: var(--hot) }
+.reis .r-trucks svg { font-size: 22px }
+.reis .r-info { justify-content: space-between; gap: 7%; padding-block: clamp(52px,6.6vw,110px) }
+.reis .r-info > div > p { margin: 18px 0 26px; color: #595c5e; font-size: clamp(16px,1.2vw,20px) }
+.reis .r-info .r-field select { background: white }
+.reis .r-lines a { display: grid; grid-template-columns: 2fr 1fr 1fr 1.1fr auto; align-items: center; gap: 12px; border-bottom: 1px solid #cccdc9; padding: 19px 0; font-size: clamp(15px,1.13vw,18px) }
+.reis .r-lines strong, .reis .r-lines b { font-size: clamp(17px,1.3vw,21px); font-weight: 570; letter-spacing: -.035em }
+.reis .r-lines span { color: #595c5e }
+.reis .r-lines b { text-align: right; white-space: nowrap }
+.reis .r-lines svg { font-size: 21px; margin-left: 10px; transition: transform .18s }
+.reis .r-lines a:hover { color: #a4370f }
+.reis .r-lines a:hover svg { transform: translate(2px,-2px) }
+.reis .r-terms { background: #fff }
+.reis .r-terms .r-shell { display: grid; grid-template-columns: 44% 1fr; gap: 7%; padding-block: clamp(52px,6vw,96px); align-items: stretch }
+.reis .r-terms img { object-fit: cover; width: 100%; height: 100%; min-height: 0; max-height: 670px; border-radius: 6px }
+.reis .r-terms .r-shell > div { align-self: center }
+.reis .r-terms article { display: flex; gap: 14px; margin-block: 30px }
+.reis .r-terms article svg { color: #da4110; font-size: 27px }
+.reis .r-terms h3 { font-size: clamp(22px,1.75vw,29px); margin: 0 0 6px; letter-spacing: -.035em }
+.reis .r-terms p { color: #545759; font-size: clamp(16px,1.16vw,19px) }
+.reis summary { display: flex; align-items: center; gap: 16px; justify-content: space-between; padding-block: 22px; font-size: clamp(18px, 1.45vw, 25px); letter-spacing: -.028em; font-weight: 500 }
+.reis details { border-bottom: 1px solid var(--line) }
+.reis footer .r-shell { display: block; padding-block: 46px }
+.reis .r-foot-main > div { display: flex; gap: 2.4vw }
+.reis .r-foot-note { color: #bdbfc2; margin-top: 32px; border-top: 1px solid #4d5053; padding-top: 26px; font-size: 14px }
+.reis .r-foot-note p { max-width: 560px }
+.reis .r-foot-note a { color: white; flex-shrink: 0 }
+@media (max-width: 1100px) {
+  .reis .r-receipt { position: static }
+  .reis .r-choice { grid-template-columns: auto 1fr auto auto }
+  .reis .r-choice svg { display: none }
+  .reis .r-info { grid-template-columns: 1fr; gap: 20px }
+  .reis .r-fleet .r-heading { flex-direction: column; align-items: start; gap: 12px }
+  .reis .r-heading p { max-width: 640px }
+  .reis .r-foot-main > div { gap: 1.8vw }
+  .reis :is(nav,.r-foot-main) { font-size: 14px }
+}
+@media (max-width: 860px) {
+  .reis .r-menu { display: grid; order: 3; place-items: center; width: 44px; height: 44px; font-size: 26px }
+  .reis .r-back { margin-left: auto }
+  .reis nav.r-expanded { display: grid; position: absolute; top: 100%; left: 0; width: 100%; background: var(--ink); padding: 0 5% 22px; gap: 0; font-size: 18px }
+  .reis nav a { min-height: 54px; border-top: 1px solid #414448 }
+  .reis .r-estimate .r-heading { align-items: start; flex-direction: column; gap: 4px }
+  .reis .r-calc { margin-top: 12px }
+  .reis .r-trucks { grid-template-columns: 1fr; gap: 48px }
+  .reis .r-trucks article { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); column-gap: 22px; align-items: center }
+  .reis .r-trucks img { grid-row: 1 / 5 }
+  .reis .r-trucks h3 { margin-top: 0 }
+  .reis .r-trucks p { margin-bottom: 12px }
+  .reis .r-terms .r-shell { grid-template-columns: 1fr; gap: 30px }
+  .reis .r-terms img { height: min(60vw,430px) }
+  .reis .r-foot-main, .reis .r-foot-note { align-items: start; flex-direction: column }
+  .reis .r-foot-main > div { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 42px; font-size: 16px }
+  .reis .r-hero-link { display: none }
+}
+@media (max-width: 680px) {
+  .reis .r-hero { background: #17191b; display: flex; flex-direction: column }
+  .reis .r-hero img { position: relative; height: 58vw; object-position: 100% 55% }
+  .reis .r-hero::before { display: none }
+  .reis .r-hero .r-shell { padding-block: 28px 32px }
+  .reis .r-choice { padding: 11px 9px; gap: 3px 8px; grid-template-columns: auto 1fr auto; font-size: 15px }
+  .reis .r-choice input { grid-row: 1 / 3; grid-column: 1 }
+  .reis .r-choice small { grid-column: 2; grid-row: 2 }
+  .reis .r-choice b { grid-column: 3; grid-row: 1 / 3; white-space: nowrap }
+  .reis .r-sizes { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px }
+  .reis .r-trucks article { display: flex; align-items: stretch }
+  .reis .r-trucks h3 { margin-top: 16px; font-size: 28px }
+  .reis .r-lines a { grid-template-columns: auto 1fr auto auto; font-size: 13px; gap: 3px 8px }
+  .reis .r-lines strong { grid-column: 1 / 3; font-size: 16px }
+  .reis .r-lines b { grid-column: 3; grid-row: 1 / 3; font-size: 16px }
+  .reis .r-lines svg { grid-column: 4; grid-row: 1 / 3; font-size: 18px; margin: 0 }
+  .reis dialog .r-pair { grid-template-columns: minmax(0,1fr) }
+  .reis dialog dl div { flex-direction: column; gap: 3px }
+  .reis dialog dd { text-align: left }
+  .reis dialog .r-dialog-controls { font-size: 13px }
+  .reis dialog button[type=submit] { font-size: 15px; text-align: left }
+  .reis .r-order-fields select { font-size: 16px }
+}
+@media print {
+  body:has(.reis dialog[open]) { overflow: visible }
+  .reis:has(dialog[open]) :is(header,footer,.r-hero,.r-heading,.r-inputs,.r-receipt > :not(dialog),.r-fleet,.r-terms,.r-info,dialog button) { display:none !important }
+  .reis:has(dialog[open]), .reis:has(dialog[open]) :is(.r-shell,.r-calc,.r-receipt,dialog,dialog form) {
+    display: block; position: static; width: 100%; max-width: none; max-height: none; height: auto;
+    background: white; color: black; margin: 0; padding: 0; overflow: visible;
+  }
+  .reis dialog::backdrop { display: none }
+  .reis dialog dl div { flex-direction: row; font-size: 11pt; padding-block: 6px }
+  .reis dialog dd { text-align: right }
+  .reis dialog h3 { font-size: 20pt }
+}
+

@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env*
+*.log
+.qa*
+review.html
+.vercel/
+AGENTS.md
+design-qa.md
+*.zip
+*.local
+*.pem
+*.key
